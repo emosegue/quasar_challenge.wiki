@@ -22,8 +22,7 @@ Consideraciones:
 
 ### REST
 Para poder definir los endpoints correctamente y validar los diagramas generados, utilicé swagger.io para definir la estructura y el endpoint de la información.
-Es posible acceder a la misma mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1)
-
+Es posible acceder a la misma mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1#/)
 
 ## Implementación
 
@@ -94,6 +93,8 @@ Esto denota claramente un error sintáctico, ya que el desfasaje puede ocurrir a
 
 Por lo tanto, el primer problema que debemos detectar es que el tamaño del mensaje sea incoherente.
 Para ello, se realiza una salvedad, no se considerarán mensajes de tipo {"mensaje", "mensaje", "mensaje"} ya que no tiene coherencia.
+
+Para esto, se obtienen todas las posibles palabras diferentes entre si y se considera una aproximación al posible tamaño del mensaje.
 
 ### IngelligenceController
 
