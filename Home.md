@@ -11,7 +11,6 @@ Basándome en el alcance del proyecto, tomé la decisión de utilizar una arquit
 
 ![architecture](https://github.com/emosegue/quasar_challenge/blob/master/documents/architecture.jpg)
 
-
 Para poder representar conceptualmente la solución, a continuación se presenta el diagrama de clases con las entidades del dominio:
 
 ![class](https://github.com/emosegue/quasar_challenge/blob/master/documents/class.jpg)
@@ -24,9 +23,6 @@ Consideraciones:
 ### REST
 Para poder definir los endpoints correctamente y validar los diagramas generados, utilicé swagger.io para definir la estructura y el endpoint de la información.
 Es posible acceder a la misma mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1)
-
-Consideraciones:
-
 
 
 ## Implementación
