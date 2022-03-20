@@ -145,8 +145,6 @@ Estructura de excepción:
 
 Cabe mencionar que para los casos de success no definí un message, ya que no lo consideré relevante. En aquellos casos donde los satélites publican su información asincrónicamente, la indicación de que la misma fué recibida y registrada, es un response code 200.
 
-* 
-
 ## Cloud Services: AWS Elastic Beanstalk
 
 Para trasladar la API Rest a la nube, opté por utilizar [Elastic Beanstalk](https://aws.amazon.com/es/elasticbeanstalk/) de Amazon Web Services.
