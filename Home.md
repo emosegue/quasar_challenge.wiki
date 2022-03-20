@@ -134,12 +134,14 @@ A continuación se mencionan algunas prácticas empleadas:
 * Manejo de responses en base a la definición del dominio, tomando como referencia [HTTP Responses Mozilla DEV](https://developer.mozilla.org/es/docs/Web/HTTP/Status)
 Estructura de excepción:
 
+```javascript
 {
     "timestamp",
     "status",
     "code",
     "message",
 }
+```
 
 Adicionalmente a esto, me gustaría mencionar que para los casos de success no definí un message ya que no lo consideré relevante en este caso. En aquellos casos donde los satélites publican su información asincrónicamente, la indicación de que la misma fué recibida y registrada, es un response code 200.
 
