@@ -20,7 +20,7 @@ Consideraciones:
 
 2. Tanto Carrier como Satellite son subclases de Spacecraft, a pesar de que actualmente solo comparten Position, ambas son del mismo tipo y dado el dominio podría agregarse a futuro una nueva clase que comparta responsabilidades en común con alguna ya implementada.
 
-### REST Api
+### REST API
 Continuando con la hipótesis de la existencia de una capa de visualización, consideré relevante establecer correctamente los endpoints y la respuesta de cada uno mediante swagger.io. Esto permitiría descomponer el avance y que el equipo de front end pueda avanzar en paralelo, para luego cambiar el origen de datos a nuestro servicio.
 
 Es posible acceder al Mocking mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1#/)
