@@ -60,21 +60,17 @@ Para ser sincero, me llevó mas tiempo que el anterior, ya que el caso en que fu
 Como la consigna dice, **puede existir un desfasaje en el mensaje**, me da a entender que cada mensaje obtenido es a lo sumo mas grande que el mensaje original.
 Veamos estos casos:
 
-1. 
-
 ```java
 messageReceived1 = {"este", "es", "", "", ""}
 ```
   Me da a entender que este mensaje no tiene un desfasaje, ya que su primer componente es una palabra no vacía, y me da a entender que el mensaje original está compuesto por 5 palabras.
 
-2. 
 ```java
 messageReceived1 = {"", "", "este", "es", "", "", ""}
 messageReceived2 = {"", "claro", "este", "es", "", "", ""}
 ```
   En este caso, no tengo evidencia suficiente para afirmar que la primer palabra de ambos mensajes no es un desfasaje. Pero se que a lo sumo el mensaje está compuesto por 6 palabras.
 
-3. 
 ```java
 messageReceived1 = {"", "", "este", "es", "", "", ""}
 messageReceived2 = {"", "claro", "este", "es", "", "", ""}
@@ -83,8 +79,6 @@ messageReceived3 = {"claro", "", "es", "un", "", ""}
 
   En este último caso, se observa claramente como el último mensaje no tiene un desfasaje, por lo tanto la primer palabra me indica que los dos anteriores si.
 
-
-4. 
 ¿Pero que hubiese sucedido si me ingresaba un mensaje con menos palabras? Por ejemplo
 ```java
 messageReceived1 = {"", "", "este", "es", "", "", ""}
