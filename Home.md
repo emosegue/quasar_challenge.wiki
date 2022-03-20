@@ -122,11 +122,10 @@ Aplicando este principio a las siguientes columnas y constatando que no existan 
 El controlador es la interface al usuario para poder interactuar con los diferentes endpoints. Para poder representar la abstracción en cuanto a la interacción de datos, se definió una capa intermedia denominada dto (Data Transfer Object) en donde se define la estructura de los diferentes JSON previamente mockeados en swagger. Es importante destacar que a pesar de que en el diagrama de arquitectura, el modelo se encuentra por debajo de la capa de negocios, en este caso el dto hace uso del modelo. Esta decisión se tomó bajo el principio de DDD y para mantener la misma semántica en todo el código.
 
 
-## REST API
+## REST API Service
 
-Para llevar a cabo la solución, utilicé Java Spring Boot.
-Mas precisamente, utilicé Spring MVC.
-
+Para llevar a cabo la solución, utilicé Java Spring Boot (Spring MVC).
+Mediante spring initialzr
 
 
 ## Cloud Services: AWS Elastic Beanstalk
