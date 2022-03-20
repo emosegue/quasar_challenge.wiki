@@ -115,8 +115,11 @@ Si efectivamente se cumple esta precondición, se deberá recorrer la lista de l
 
 ![image](https://user-images.githubusercontent.com/11935515/159174969-25f653f1-7245-41a9-b354-88df487159e5.png)
 
+Aplicando este principio a las siguientes columnas y constatando que no existan palabras diferentes por columna, vamos decodificando el mensaje.
 
 ### IngelligenceController
+
+El controlador es la interface al usuario para poder interactuar con los diferentes endpoints. Para poder representar la abstracción en cuanto a la interacción de datos, se definió una capa intermedia denominada dto (Data Transfer Object) en donde se define la estructura de los diferentes JSON previamente mockeados en swagger. Es importante destacar que a pesar de que en el diagrama de arquitectura, el modelo se encuentra por debajo de la capa de negocios, en este caso el dto hace uso del modelo. Esta decisión se tomó bajo el principio de DDD y para mantener la misma semántica en todo el código.
 
 
 ## REST API
