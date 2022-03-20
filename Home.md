@@ -125,9 +125,25 @@ El controlador es la interface al usuario para poder interactuar con los diferen
 ## REST API Service
 
 Para llevar a cabo la solución, utilicé Java Spring Boot (Spring MVC).
-Considero que no hay mucha información adicional que agregar a esta sección
+Considero que no hay mucha información adicional que agregar a excepción de que intenté aplicar buenas prácticas en cuando a los siguientes aspectos:
 
+* Definición de clases de interacción con usuario
+* Estructura Maven en el sistema de archivos
+* Uso de dependencias en artifacts dentro de pom.xml desde el Maven Repository.
+* Manejo de excepciones de tipo Runtime
+* Manejo de responses en base a la definición del dominio, tomando como referencia [HTTP Responses Mozilla DEV](https://developer.mozilla.org/es/docs/Web/HTTP/Status)
+Estructura de excepción:
 
+{
+    "timestamp",
+    "status",
+    "code",
+    "message",
+}
+
+Adicionalmente a esto, 
+
+* 
 
 ## Cloud Services: AWS Elastic Beanstalk
 
