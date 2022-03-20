@@ -157,10 +157,16 @@ Esta desición viene aparejada a que consideré que la complejidad del desafío 
 ### Testing Unitarios
 
 Para realizar pruebas unitarias a los métodos implementados, se utilizo [JUnit](https://junit.org/junit5/).
-En el entregable se incluye un paquete dedicado al testing junto con una batería de pruebas que representan los posibles escenarios de éxito y error.
+El mismo está diréctamente incluido en las referencias del proyecto como  ```<artifactId>spring-boot-starter-test</artifactId>```
+Los testing unitarios se realizaron para los siguientes components
+
+* LocationService
+* MessageService
+* IntelligenceController
 
 ### Testing del servicio REST
 
-Para probar el servicio se utilizo [Apache JMETER](https://jmeter.apache.org/)
+Para probar el funcionamiento del servicio REST, se utilizó el cliente Postman.
+En donde se definió una batería de pruebas para cada caso, chequeando que la forma en que se definió el resultado esperado, llegue al cliente.
 
 ***
