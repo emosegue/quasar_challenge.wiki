@@ -39,7 +39,7 @@ getLocation(double[][] positions, double[] distances) : double[] calculatedPosit
 
 Para ello, me puse a investigar que tipo de función matemática me permitiría realizar este cálculo y bajo que condiciones podría llegar a no efectuarse el mismo, para considerarlas como excepciones.
 Finalmente di con la función "Trilateración" donde puede encontrarse documentación en el siguiente enlace a Para ello, me puse a investigar que tipo de función matemática me permitiría realizar este cálculo y bajo que condiciones podría llegar a no efectuarse el mismo, para considerarlas como excepciones.
-Finalmente di con la función [Trilateración](https://es.wikipedia.org/wiki/Trilateración/)
+Finalmente di con la función [Trilateración](https://es.wikipedia.org/wiki/Trilateraci%C3%B3n)
 
 En primer instancia, intenté implementar la función por mi mismo para el caso específico de tres coordenadas y tres distancias, tomando como guía el paper [An Algebraic Solution to the Multilateration Problem](https://ciis.lcsr.jhu.edu/lib/exe/fetch.php?media=courses:446:2016:446-2016-08:algebraicmultilaterationnorrdine.pdf)
 .Luego de un tiempo, me di cuenta que me iba a llevar mucho tiempo implementarla y que limitaba notablemente la escalabilidad del proyecto si a futuro quería enviarle 4, 5 o mas coordenadas a la función. Además considero que el objetivo principal del challenge no es la implementación. Por eso decidí buscar alguna librería que tuviese implementada estas operaciones. Afortunadamente di con el repositorio del usuario 
