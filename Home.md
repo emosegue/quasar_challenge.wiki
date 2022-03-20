@@ -143,7 +143,7 @@ Estructura de excepción:
 }
 ```
 
-Adicionalmente a esto, me gustaría mencionar que para los casos de success no definí un message ya que no lo consideré relevante en este caso. En aquellos casos donde los satélites publican su información asincrónicamente, la indicación de que la misma fué recibida y registrada, es un response code 200.
+Cabe mencionar que para los casos de success no definí un message, ya que no lo consideré relevante. En aquellos casos donde los satélites publican su información asincrónicamente, la indicación de que la misma fué recibida y registrada, es un response code 200.
 
 * 
 
