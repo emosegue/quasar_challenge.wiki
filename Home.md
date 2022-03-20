@@ -20,9 +20,12 @@ Consideraciones:
 
 2. Tanto Carrier como Satellite son subclases de Spacecraft, a pesar de que actualmente solo comparten Position, ambas son del mismo tipo y dado el dominio podría agregarse a futuro una nueva clase que comparta responsabilidades en común con alguna ya implementada.
 
-### REST
-Para poder definir los endpoints correctamente y validar los diagramas generados, utilicé swagger.io para definir la estructura y el endpoint de la información.
-Es posible acceder a la misma mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1#/)
+### REST Api
+Continuando con la hipótesis de la existencia de una capa de visualización, consideré relevante establecer correctamente los endpoints y la respuesta de cada uno mediante swagger.io. Esto permitiría descomponer el avance y que el equipo de front end pueda avanzar en paralelo, para luego cambiar el origen de datos a nuestro servicio.
+
+Es posible acceder al Mocking mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1#/)
+
+_Como dato complementario, al finalizar el proyecto, di con una extención en IntelliJ para documentar esto también._
 
 ## Implementación
 
@@ -42,7 +45,7 @@ En primer instancia, intenté implementar la función por mi mismo para el caso 
 .Luego de un tiempo, me di cuenta que me iba a llevar mucho tiempo implementarla y que limitaba notablemente la escalabilidad del proyecto si a futuro quería enviarle 4, 5 o mas coordenadas a la función. Además considero que el objetivo principal del challenge no es la implementación. Por eso decidí buscar alguna librería que tuviese implementada estas operaciones. Afortunadamente di con el repositorio del usuario 
 [lemminggapex](https://github.com/lemmingapex/trilateration), quien no solamente tenía la función implementada sino que también tenía implementados test unitarios con JUnit para la misma con exactamente el caso de uso que necesitaba.
 
-Luego de hacer los test correspondientes, identifiqué que cuando la función no puede calcular ambas componentes, simplemente devuelve una sola. Lo cual es condición suficiente para indicar al usuario que no es posible llevar a cabo el cálculo.
+Luego de hacer los test correspondientes, no pude identificar alguna entrada sobre la cual la función no pueda realizar el cálculo. De todas formas consideré la posibilidad de que devuelva una sola coordenada como caso de error.
 
 ### MessageController
 
@@ -91,10 +94,27 @@ messageReceived3 = {"claro", ""}
 
 Esto denota claramente un error sintáctico, ya que el desfasaje puede ocurrir al comienzo del array, y como mencioné antes. El tamaño del mensaje será de a lo sumo **array.length-offset**
 
-Por lo tanto, el primer problema que debemos detectar es que el tamaño del mensaje sea incoherente.
-Para ello, se realiza una salvedad, no se considerarán mensajes de tipo {"mensaje", "mensaje", "mensaje"} ya que no tiene coherencia.
+Por lo tanto, el primer problema que debemos detectar es que el tamaño del mensaje sea "incoherente". Esto significa que a lo sumo uno de los satélites tiene un mensaje con menos componentes que el resto (Ejemplo 4).
 
-Para esto, se obtienen todas las posibles palabras diferentes entre si y se considera una aproximación al posible tamaño del mensaje.
+Para ello, se realiza una salvedad, no se considerarán mensajes de tipo {"mensaje", "mensaje", "mensaje"} por ejemplo.
+
+Para identificar este caso, se obtienen todas las posibles palabras diferentes entre si y se considera una aproximación al tamaño del mensaje. En función de este tamaño, se eliminan los espacios en blanco que se anteponen a la primer palabra intentando dejar los arreglos con igual cantidad de componentes.
+
+![image](https://user-images.githubusercontent.com/11935515/159174821-b9bd5ef3-fe5d-45f7-8375-1d3b2dbdd159.png)
+
+
+Una vez procesado el offset, y antes de realizar el proceso de decodificación del mensaje, debemos chequear que efectivamente todas las listas tengan la misma longitud, ya que pueden existir casos en donde haya espacios al final de un mensaje, que no se consolidan en el proceso anterior.
+
+![image](https://user-images.githubusercontent.com/11935515/159174886-164a53b3-717a-48ba-a287-99407554dd3d.png)
+
+Si efectivamente se cumple esta precondición, se deberá recorrer la lista de listas de palabras para ir conformando el mensaje. Para ello, prioricé la performance de recorrer esta matriz la menor cantidad de veces. Alternando todas las filas para cada columna como se muestra a continuación, para la primer columna
+
+![image](https://user-images.githubusercontent.com/11935515/159174946-7fd3be08-7e17-41d2-92ff-22f8c6f94f6c.png)
+
+![image](https://user-images.githubusercontent.com/11935515/159174949-852f2730-f5a5-4cf2-b551-374ddb3390d5.png)
+
+![image](https://user-images.githubusercontent.com/11935515/159174969-25f653f1-7245-41a9-b354-88df487159e5.png)
+
 
 ### IngelligenceController
 
