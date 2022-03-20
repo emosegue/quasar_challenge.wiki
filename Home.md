@@ -125,7 +125,8 @@ El controlador es la interface al usuario para poder interactuar con los diferen
 ## REST API Service
 
 Para llevar a cabo la solución, utilicé Java Spring Boot (Spring MVC).
-Mediante spring initialzr
+Considero que no hay mucha información adicional que agregar a esta sección
+
 
 
 ## Cloud Services: AWS Elastic Beanstalk
