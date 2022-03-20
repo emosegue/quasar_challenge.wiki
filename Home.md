@@ -144,13 +144,16 @@ Cabe mencionar que para los casos de success no definí un message, ya que no lo
 Para trasladar la API Rest a la nube, opté por utilizar [Elastic Beanstalk](https://aws.amazon.com/es/elasticbeanstalk/) de Amazon Web Services.
 Esta desición viene aparejada a que consideré que la complejidad del desafío no estaba orientada a los servicios tipo Cloud, y Elastic Beanstalk se caracteriza por su facilidad en el despliegue de aplicaciones.
 
-## Testing
+## Test
+
+Si bien esta sección aparece al final del documento, se lleva a cabo durante la etapa de implementación y al finalizar la misma.
+El objetivo es poder identificar que los casos de error y que sean tratados.
 
 ### Testing Unitarios
 
 Para realizar pruebas unitarias a los métodos implementados, se utilizo [JUnit](https://junit.org/junit5/).
 El mismo está diréctamente incluido en las referencias del proyecto como  ```<artifactId>spring-boot-starter-test</artifactId>```
-Los testing unitarios se realizaron para los siguientes components
+Los testing unitarios se realizaron para los siguientes components considerando entradas que funcionan correctamente y otras que producen error
 
 * LocationService
 * MessageService
