@@ -175,7 +175,7 @@ Los testing unitarios se realizaron para los siguientes components considerando 
 Es posible ejecutar los test con el siguiente comando:
 
 ```console
-\.mvnw.cmd test
+.\mvnw.cmd test
 ```
 
 ### Testing del servicio REST
