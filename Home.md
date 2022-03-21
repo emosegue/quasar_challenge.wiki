@@ -25,7 +25,9 @@ Continuando con la hipótesis de la existencia de una capa de visualización, co
 
 Es posible acceder al API Definition mediante el siguiente [enlace](https://app.swaggerhub.com/apis/emamosegue/intelligenceservice/v1#/)
 
-_Como dato complementario, al finalizar el proyecto, di con una extención en IntelliJ para documentar esto también._
+_Como dato complementario, al finalizar la implementación di con la extensión de swagger para IntelliJ que permite generar esta documentación automáticamente. Si bien no se utilizaron anotaciones en el controlador, es un paso importante mantener la documentación de la API de forma automática a partir del código._
+
+Es posible acceder a la misma mediante el siguiente [enlace](/swagger-ui/index.html#/)
 
 ## Implementación
 
