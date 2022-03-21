@@ -146,6 +146,14 @@ Cabe mencionar que para los casos de success no definí un message, ya que no lo
 Para trasladar la API Rest a la nube, opté por utilizar [Elastic Beanstalk](https://aws.amazon.com/es/elasticbeanstalk/) de Amazon Web Services.
 Esta desición viene aparejada a que consideré que la complejidad del desafío no estaba orientada a los servicios tipo Cloud, y Elastic Beanstalk se caracteriza por su facilidad en el despliegue de aplicaciones.
 
+Para poder acceder a los diferentes endpoints, es necesario hacerlo mediante las siguientes URLs
+
+[test](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/test)
+[topsecret](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret)
+[topsecret_split](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret_split)
+[topsecret_split/{satellite_name}](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret_split/{satellite_name})
+
+
 ## Test
 
 Si bien esta sección aparece al final del documento, se lleva a cabo durante la etapa de implementación y al finalizar la misma.
