@@ -172,6 +172,12 @@ Los testing unitarios se realizaron para los siguientes components considerando 
 * MessageService
 * IntelligenceController
 
+Es posible ejecutar los test con el siguiente comando:
+
+```console
+\.mvnw.cmd test
+```
+
 ### Testing del servicio REST
 
 Para probar el funcionamiento del servicio REST, se utilizó el cliente Postman.
