@@ -27,7 +27,7 @@ Es posible acceder al API Definition mediante el siguiente [enlace](https://app.
 
 _Como dato complementario, al finalizar la implementación di con la extensión de swagger para IntelliJ que permite generar esta documentación automáticamente. Si bien no se utilizaron anotaciones en el controlador, es un paso importante mantener la documentación de la API de forma automática a partir del código._
 
-Es posible acceder a la misma mediante el siguiente [enlace](/swagger-ui/index.html#/)
+Es posible acceder a la misma mediante el siguiente [enlace](http://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/swagger-ui.html)
 
 ## Implementación
 
@@ -148,10 +148,13 @@ Esta desición viene aparejada a que consideré que la complejidad del desafío 
 
 Para poder acceder a los diferentes endpoints, es necesario hacerlo mediante las siguientes URLs
 
-[test](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/test)
-[topsecret](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret)
-[topsecret_split](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret_split)
-[topsecret_split/{satellite_name}](https://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret_split/{satellite_name})
+[test](http://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/test)
+
+[topsecret](http://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret)
+
+[topsecret_split](http://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret_split)
+
+[topsecret_split/{satellite_name}](http://intelligenceservice-env-3.eba-igkzwmap.us-east-2.elasticbeanstalk.com/intelligenceservice/v1/topsecret_split/{satellite_name})
 
 
 ## Test
