@@ -183,4 +183,6 @@ Es posible ejecutar los test con el siguiente comando:
 Para probar el funcionamiento del servicio REST, se utilizó el cliente Postman.
 En donde se definió una batería de pruebas para cada caso, chequeando que la forma en que se definió el resultado esperado, llegue al cliente.
 
+Se adjunta dentro del documents un json con la definición para cargar sobre postman.
+
 ***
